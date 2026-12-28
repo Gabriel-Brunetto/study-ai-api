@@ -1,0 +1,25 @@
+### ASK
+POST http://localhost:3000/study/ask
+Content-Type:application/json
+
+{
+    "question": "O que e o sol"
+}
+
+### SUMMARIZE
+POST http://localhost:3000/study/localhost:3000/study/summarize
+Content-Type:application/json
+
+{
+    "content": "O Sol é uma estrela no centro do nosso Sistema Solar. Ele é formado principalmente por gases muito quentes e produz luz e calor por meio de reações nucleares em seu interior. A Terra e os outros planetas giram ao seu redor."
+}
+
+### EXERCISES
+POST http://localhost:3000/study/exercises
+Content-Type:application/json
+
+{
+    "topic": "O Sol é uma estrela no centro do nosso Sistema Solar. Ele é formado principalmente por gases muito quentes e produz luz e calor por meio de reações nucleares em seu interior. A Terra e os outros planetas giram ao seu redor.",
+    "difficulty": "easy",
+    "count": 5
+}
